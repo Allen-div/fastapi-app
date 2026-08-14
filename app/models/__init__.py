@@ -1,0 +1,3 @@
+from app.models.article import Article
+from app.models.user import User
+from app.models.favorite import Favorite

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+dist/
+build/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境变量和敏感信息
+.env
+.env.local
+.env.*.local
+alembic.ini  # 如果包含敏感信息
+
+# 日志
+*.log
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# Alembic 缓存
+alembic/versions/__pycache__/
+alembic/versions/*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 其他
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/git status  # 应该看不到 .env 文件
