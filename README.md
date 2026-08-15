@@ -41,7 +41,7 @@
 - **认证**: JWT (python-jose)
 - **密码加密**: Passlib (bcrypt)
 - **配置管理**: Pydantic Settings
-- **测试**: Pytest + pytest-asyncio
+- **测试**: 待补充
 
 ## 📦 安装部署
 
@@ -49,16 +49,16 @@
 
 ```bash
 git clone <repository-url>
-cd fastapi_project
+cd fastapi-app
 ```
 
 ### 2. 创建虚拟环境
 
 ```bash
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-# 或
-venv\Scripts\activate  # Windows
+conda create -n env_name python=3.13 -y
+conda activate env_name  
+
+
 ```
 
 ### 3. 安装依赖
@@ -93,7 +93,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES=30
 # App
 APP_NAME=FastAPI Project
 DEBUG=True
-API_V1_PREFIX=/api/v1
+API_PREFIX=/api
 ```
 
 ### 5. 创建数据库
@@ -129,12 +129,6 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 # 生产模式
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
-```
-
-### 8. 使用 Docker Compose（可选）
-
-```bash
-docker-compose up -d
 ```
 
 ## 📚 API 文档
@@ -279,7 +273,7 @@ fastapi_project/
 ├── .env.example               # 环境变量示例
 ├── alembic.ini                # Alembic 配置
 ├── requirements.txt           # 项目依赖
-└── docker-compose.yml        # Docker 编排
+└── run.py                     # 启动文件
 ```
 
 ## 🔧 常用命令
