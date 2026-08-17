@@ -1,6 +1,3 @@
-# fastapi测试项目
-
-
 # FastAPI 异步项目
 
 一个基于 FastAPI 的异步 Web 应用，实现了用户认证、文章管理和收藏功能。
